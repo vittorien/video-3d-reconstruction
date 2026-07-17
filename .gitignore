@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local env / secrets
+.env
+
+# Generated demo artifacts (regenerate with `python main.py --demo`).
+# The outputs/ directory itself is kept via outputs/.gitkeep.
+outputs/*.ply
+outputs/*.obj
+outputs/*.mp4
+outputs/*_frames/

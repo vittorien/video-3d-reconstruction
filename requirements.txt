@@ -1,0 +1,18 @@
+# --- Core (required) -------------------------------------------------------
+# The SfM back-end, PLY/OBJ writers and the whole synthetic pipeline run on
+# numpy alone -- this is the deterministic, local fallback.
+numpy>=1.23
+
+# --- Recommended (optional) ------------------------------------------------
+# OpenCV enables real video (.mp4/.avi) decoding, image I/O and ORB feature
+# tracking. The synthetic demo and the full test suite still pass without it,
+# but a couple of video/ORB tests are skipped.
+opencv-python-headless>=4.5
+
+# Test runner.
+pytest>=7.0
+
+# --- Truly optional --------------------------------------------------------
+# Open3D is used only if it happens to be importable (meshing / GUI viewing).
+# It has no wheels for some Python versions and is NOT required.
+# open3d>=0.17

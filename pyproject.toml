@@ -1,0 +1,18 @@
+[project]
+name = "video-3d-reconstruction"
+version = "0.1.0"
+description = "A modular, dependency-light 3D scene reconstruction pipeline (video -> colored point cloud) with a synthetic spinning-box fallback."
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+# OpenCV enables real video decoding and ORB feature tracking.
+cv = ["opencv-python-headless>=4.5"]
+# Open3D is used only if importable (no wheels on some Python versions).
+viz = ["open3d>=0.17"]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
